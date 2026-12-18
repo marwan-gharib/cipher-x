@@ -75,8 +75,8 @@ CipherX is engineered using a robust **Feature-First Clean Architecture**, ensur
 
 **1. Clone the repository:**
 ```bash
-git clone https://github.com/your-username/encryption_caeser_vigenere.git
-cd encryption_caeser_vigenere
+git clone https://github.com/marwan-gharib/cipher-x.git
+cd cipher-x
 ```
 
 **2. Install dependencies and run code generators:**
